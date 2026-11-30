@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "captured_utc": "2026-11-30T17:53:27+00:00",
+ "captured_utc": "2026-11-30T18:58:43+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
    "expiries": 12,
-   "rows": 3153
+   "rows": 3144
   },
   "QQQ": {
    "ok": true,
@@ -15,12 +15,12 @@
   "IWM": {
    "ok": true,
    "expiries": 12,
-   "rows": 1112
+   "rows": 1113
   },
   "SMH": {
    "ok": true,
    "expiries": 12,
-   "rows": 1694
+   "rows": 1684
   },
   "IGV": {
    "ok": true,
@@ -45,7 +45,7 @@
   "EEM": {
    "ok": true,
    "expiries": 10,
-   "rows": 656
+   "rows": 657
   },
   "VTV": {
    "ok": true,
@@ -70,12 +70,12 @@
   "XLV": {
    "ok": true,
    "expiries": 9,
-   "rows": 785
+   "rows": 786
   },
   "XLY": {
    "ok": true,
    "expiries": 9,
-   "rows": 628
+   "rows": 629
   },
   "XLP": {
    "ok": true,
@@ -130,12 +130,12 @@
   "TSLA": {
    "ok": true,
    "expiries": 12,
-   "rows": 1356
+   "rows": 1367
   },
   "GOOGL": {
    "ok": true,
    "expiries": 12,
-   "rows": 1112
+   "rows": 1123
   },
   "NVDA": {
    "ok": true,
@@ -145,12 +145,12 @@
   "AMZN": {
    "ok": true,
    "expiries": 12,
-   "rows": 875
+   "rows": 873
   },
   "MSFT": {
    "ok": true,
    "expiries": 14,
-   "rows": 1542
+   "rows": 1543
   },
   "META": {
    "ok": true,
@@ -160,7 +160,7 @@
   "AMD": {
    "ok": true,
    "expiries": 13,
-   "rows": 1355
+   "rows": 1342
   },
   "MU": {
    "ok": true,
@@ -185,7 +185,7 @@
   "RKLB": {
    "ok": true,
    "expiries": 12,
-   "rows": 612
+   "rows": 616
   },
   "ONDS": {
    "ok": true,
@@ -195,7 +195,7 @@
   "SPCX": {
    "ok": true,
    "expiries": 13,
-   "rows": 899
+   "rows": 894
   },
   "DRAM": {
    "ok": true,
@@ -205,12 +205,12 @@
   "USO": {
    "ok": true,
    "expiries": 14,
-   "rows": 1912
+   "rows": 1915
   },
   "GLD": {
    "ok": true,
    "expiries": 10,
-   "rows": 1588
+   "rows": 1593
   },
   "SLV": {
    "ok": true,
@@ -220,32 +220,32 @@
   "IBIT": {
    "ok": true,
    "expiries": 11,
-   "rows": 768
+   "rows": 767
   },
   "TLT": {
    "ok": true,
    "expiries": 14,
-   "rows": 1040
+   "rows": 1037
   },
   "EWY": {
    "ok": true,
    "expiries": 12,
-   "rows": 1083
+   "rows": 1081
   },
   "NBIS": {
    "ok": true,
    "expiries": 14,
-   "rows": 917
+   "rows": 913
   },
   "AAOI": {
    "ok": true,
    "expiries": 11,
-   "rows": 600
+   "rows": 603
   },
   "TWST": {
    "ok": true,
    "expiries": 5,
-   "rows": 206
+   "rows": 204
   },
   "PURR": {
    "ok": true,
