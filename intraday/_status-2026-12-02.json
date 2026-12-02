@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-02",
+ "captured_utc": "2026-12-02T14:53:29+00:00",
+ "symbols": {
+  "SPY": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 2876
+  },
+  "QQQ": {
+   "ok": true,
+   "expiries": 13,
+   "rows": 2994
+  },
+  "IWM": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1118
+  },
+  "SMH": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1742
+  },
+  "IGV": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 876
+  },
+  "XBI": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 798
+  },
+  "KRE": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 530
+  },
+  "GDX": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 874
+  },
+  "EEM": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 657
+  },
+  "VTV": {
+   "ok": true,
+   "expiries": 4,
+   "rows": 143
+  },
+  "VUG": {
+   "ok": true,
+   "expiries": 6,
+   "rows": 271
+  },
+  "XLK": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 1194
+  },
+  "XLF": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 547
+  },
+  "XLV": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 789
+  },
+  "XLY": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 636
+  },
+  "XLP": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 550
+  },
+  "XLE": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 690
+  },
+  "XLI": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 819
+  },
+  "XLB": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 437
+  },
+  "XLU": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 506
+  },
+  "XLRE": {
+   "ok": true,
+   "expiries": 4,
+   "rows": 114
+  },
+  "XLC": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 467
+  },
+  "KWEB": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 387
+  },
+  "FXI": {
+   "ok": true,
+   "expiries": 14,
+   "rows": 488
+  },
+  "AAPL": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 985
+  },
+  "TSLA": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1386
+  },
+  "GOOGL": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1138
+  },
+  "NVDA": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 960
+  },
+  "AMZN": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 885
+  },
+  "MSFT": {
+   "ok": true,
+   "expiries": 14,
+   "rows": 1554
+  },
+  "META": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1650
+  },
+  "AMD": {
+   "ok": true,
+   "expiries": 13,
+   "rows": 1407
+  },
+  "MU": {
+   "ok": true,
+   "expiries": 14,
+   "rows": 2063
+  },
+  "CRWV": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 680
+  },
+  "IONQ": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 450
+  },
+  "OWL": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 244
+  },
+  "RKLB": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 597
+  },
+  "ONDS": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 345
+  },
+  "SPCX": {
+   "ok": true,
+   "expiries": 13,
+   "rows": 899
+  },
+  "DRAM": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 895
+  },
+  "USO": {
+   "ok": true,
+   "expiries": 14,
+   "rows": 1939
+  },
+  "GLD": {
+   "ok": true,
+   "expiries": 10,
+   "rows": 1531
+  },
+  "SLV": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1027
+  },
+  "IBIT": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 742
+  },
+  "TLT": {
+   "ok": true,
+   "expiries": 14,
+   "rows": 1053
+  },
+  "EWY": {
+   "ok": true,
+   "expiries": 12,
+   "rows": 1097
+  },
+  "NBIS": {
+   "ok": true,
+   "expiries": 14,
+   "rows": 913
+  },
+  "AAOI": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 586
+  },
+  "TWST": {
+   "ok": true,
+   "expiries": 5,
+   "rows": 206
+  },
+  "PURR": {
+   "ok": true,
+   "expiries": 9,
+   "rows": 275
+  },
+  "NKE": {
+   "ok": true,
+   "expiries": 11,
+   "rows": 465
+  }
+ }
+}
