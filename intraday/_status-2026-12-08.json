@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "captured_utc": "2026-12-08T19:59:00+00:00",
+ "captured_utc": "2026-12-08T20:53:43+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
@@ -15,12 +15,12 @@
   "IWM": {
    "ok": true,
    "expiries": 13,
-   "rows": 1289
+   "rows": 1290
   },
   "SMH": {
    "ok": true,
    "expiries": 13,
-   "rows": 1793
+   "rows": 1794
   },
   "IGV": {
    "ok": true,
@@ -30,7 +30,7 @@
   "XBI": {
    "ok": true,
    "expiries": 9,
-   "rows": 799
+   "rows": 797
   },
   "KRE": {
    "ok": true,
@@ -40,7 +40,7 @@
   "GDX": {
    "ok": true,
    "expiries": 10,
-   "rows": 975
+   "rows": 964
   },
   "EEM": {
    "ok": true,
@@ -70,7 +70,7 @@
   "XLV": {
    "ok": true,
    "expiries": 9,
-   "rows": 757
+   "rows": 758
   },
   "XLY": {
    "ok": true,
@@ -90,7 +90,7 @@
   "XLI": {
    "ok": true,
    "expiries": 9,
-   "rows": 796
+   "rows": 795
   },
   "XLB": {
    "ok": true,
@@ -110,7 +110,7 @@
   "XLC": {
    "ok": true,
    "expiries": 9,
-   "rows": 460
+   "rows": 459
   },
   "KWEB": {
    "ok": true,
@@ -130,7 +130,7 @@
   "TSLA": {
    "ok": true,
    "expiries": 13,
-   "rows": 1445
+   "rows": 1463
   },
   "GOOGL": {
    "ok": true,
@@ -140,12 +140,12 @@
   "NVDA": {
    "ok": true,
    "expiries": 14,
-   "rows": 1068
+   "rows": 1055
   },
   "AMZN": {
    "ok": true,
    "expiries": 13,
-   "rows": 932
+   "rows": 934
   },
   "MSFT": {
    "ok": true,
@@ -155,7 +155,7 @@
   "META": {
    "ok": true,
    "expiries": 13,
-   "rows": 1794
+   "rows": 1796
   },
   "AMD": {
    "ok": true,
@@ -165,7 +165,7 @@
   "MU": {
    "ok": true,
    "expiries": 15,
-   "rows": 2153
+   "rows": 2158
   },
   "CRWV": {
    "ok": true,
@@ -210,7 +210,7 @@
   "GLD": {
    "ok": true,
    "expiries": 12,
-   "rows": 1854
+   "rows": 1855
   },
   "SLV": {
    "ok": true,
@@ -230,7 +230,7 @@
   "EWY": {
    "ok": true,
    "expiries": 12,
-   "rows": 1074
+   "rows": 1076
   },
   "NBIS": {
    "ok": true,
@@ -245,7 +245,7 @@
   "TWST": {
    "ok": true,
    "expiries": 5,
-   "rows": 209
+   "rows": 207
   },
   "PURR": {
    "ok": true,
@@ -255,7 +255,7 @@
   "NKE": {
    "ok": true,
    "expiries": 11,
-   "rows": 445
+   "rows": 448
   }
  }
 }
