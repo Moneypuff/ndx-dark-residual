@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "captured_utc": "2026-12-10T19:09:22+00:00",
+ "captured_utc": "2026-12-10T20:23:44+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
@@ -20,22 +20,22 @@
   "SMH": {
    "ok": true,
    "expiries": 13,
-   "rows": 1729
+   "rows": 1731
   },
   "IGV": {
    "ok": true,
    "expiries": 12,
-   "rows": 860
+   "rows": 861
   },
   "XBI": {
    "ok": true,
    "expiries": 9,
-   "rows": 804
+   "rows": 805
   },
   "KRE": {
    "ok": true,
    "expiries": 10,
-   "rows": 554
+   "rows": 555
   },
   "GDX": {
    "ok": true,
@@ -45,7 +45,7 @@
   "EEM": {
    "ok": true,
    "expiries": 10,
-   "rows": 653
+   "rows": 654
   },
   "VTV": {
    "ok": true,
@@ -55,7 +55,7 @@
   "VUG": {
    "ok": true,
    "expiries": 6,
-   "rows": 287
+   "rows": 288
   },
   "XLK": {
    "ok": true,
@@ -70,7 +70,7 @@
   "XLV": {
    "ok": true,
    "expiries": 9,
-   "rows": 763
+   "rows": 765
   },
   "XLY": {
    "ok": true,
@@ -100,7 +100,7 @@
   "XLU": {
    "ok": true,
    "expiries": 11,
-   "rows": 488
+   "rows": 486
   },
   "XLRE": {
    "ok": true,
@@ -125,17 +125,17 @@
   "AAPL": {
    "ok": true,
    "expiries": 14,
-   "rows": 1084
+   "rows": 1090
   },
   "TSLA": {
    "ok": true,
    "expiries": 13,
-   "rows": 1365
+   "rows": 1376
   },
   "GOOGL": {
    "ok": true,
    "expiries": 13,
-   "rows": 1168
+   "rows": 1165
   },
   "NVDA": {
    "ok": true,
@@ -150,7 +150,7 @@
   "MSFT": {
    "ok": true,
    "expiries": 15,
-   "rows": 1610
+   "rows": 1604
   },
   "META": {
    "ok": true,
@@ -160,7 +160,7 @@
   "AMD": {
    "ok": true,
    "expiries": 14,
-   "rows": 1413
+   "rows": 1399
   },
   "MU": {
    "ok": true,
@@ -180,12 +180,12 @@
   "OWL": {
    "ok": true,
    "expiries": 10,
-   "rows": 244
+   "rows": 243
   },
   "RKLB": {
    "ok": true,
    "expiries": 12,
-   "rows": 585
+   "rows": 589
   },
   "ONDS": {
    "ok": true,
@@ -195,7 +195,7 @@
   "SPCX": {
    "ok": true,
    "expiries": 14,
-   "rows": 925
+   "rows": 924
   },
   "DRAM": {
    "ok": true,
@@ -210,12 +210,12 @@
   "GLD": {
    "ok": true,
    "expiries": 12,
-   "rows": 1849
+   "rows": 1844
   },
   "SLV": {
    "ok": true,
    "expiries": 13,
-   "rows": 1070
+   "rows": 1066
   },
   "IBIT": {
    "ok": true,
@@ -255,7 +255,7 @@
   "NKE": {
    "ok": true,
    "expiries": 11,
-   "rows": 444
+   "rows": 447
   }
  }
 }
