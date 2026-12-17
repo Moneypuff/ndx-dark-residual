@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "captured_utc": "2026-12-17T18:26:21+00:00",
+ "captured_utc": "2026-12-17T19:32:15+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
@@ -10,7 +10,7 @@
   "QQQ": {
    "ok": true,
    "expiries": 14,
-   "rows": 3409
+   "rows": 3398
   },
   "IWM": {
    "ok": true,
@@ -20,7 +20,7 @@
   "SMH": {
    "ok": true,
    "expiries": 14,
-   "rows": 1988
+   "rows": 1972
   },
   "IGV": {
    "ok": true,
@@ -30,17 +30,17 @@
   "XBI": {
    "ok": true,
    "expiries": 10,
-   "rows": 809
+   "rows": 812
   },
   "KRE": {
    "ok": true,
    "expiries": 12,
-   "rows": 624
+   "rows": 622
   },
   "GDX": {
    "ok": true,
    "expiries": 12,
-   "rows": 1063
+   "rows": 1054
   },
   "EEM": {
    "ok": true,
@@ -70,12 +70,12 @@
   "XLV": {
    "ok": true,
    "expiries": 11,
-   "rows": 858
+   "rows": 859
   },
   "XLY": {
    "ok": true,
    "expiries": 11,
-   "rows": 630
+   "rows": 629
   },
   "XLP": {
    "ok": true,
@@ -115,7 +115,7 @@
   "KWEB": {
    "ok": true,
    "expiries": 11,
-   "rows": 410
+   "rows": 407
   },
   "FXI": {
    "ok": true,
@@ -130,12 +130,12 @@
   "TSLA": {
    "ok": true,
    "expiries": 14,
-   "rows": 1549
+   "rows": 1537
   },
   "GOOGL": {
    "ok": true,
    "expiries": 14,
-   "rows": 1247
+   "rows": 1257
   },
   "NVDA": {
    "ok": true,
@@ -150,27 +150,27 @@
   "MSFT": {
    "ok": true,
    "expiries": 16,
-   "rows": 1716
+   "rows": 1713
   },
   "META": {
    "ok": true,
    "expiries": 14,
-   "rows": 1950
+   "rows": 1958
   },
   "AMD": {
    "ok": true,
    "expiries": 15,
-   "rows": 1655
+   "rows": 1663
   },
   "MU": {
    "ok": true,
    "expiries": 16,
-   "rows": 2542
+   "rows": 2537
   },
   "CRWV": {
    "ok": true,
    "expiries": 14,
-   "rows": 794
+   "rows": 790
   },
   "IONQ": {
    "ok": true,
@@ -185,7 +185,7 @@
   "RKLB": {
    "ok": true,
    "expiries": 14,
-   "rows": 701
+   "rows": 700
   },
   "ONDS": {
    "ok": true,
@@ -195,22 +195,22 @@
   "SPCX": {
    "ok": true,
    "expiries": 15,
-   "rows": 948
+   "rows": 945
   },
   "DRAM": {
    "ok": true,
    "expiries": 14,
-   "rows": 979
+   "rows": 977
   },
   "USO": {
    "ok": true,
    "expiries": 16,
-   "rows": 2128
+   "rows": 2134
   },
   "GLD": {
    "ok": true,
    "expiries": 13,
-   "rows": 1841
+   "rows": 1848
   },
   "SLV": {
    "ok": true,
@@ -220,7 +220,7 @@
   "IBIT": {
    "ok": true,
    "expiries": 13,
-   "rows": 847
+   "rows": 838
   },
   "TLT": {
    "ok": true,
@@ -235,12 +235,12 @@
   "NBIS": {
    "ok": true,
    "expiries": 16,
-   "rows": 993
+   "rows": 994
   },
   "AAOI": {
    "ok": true,
    "expiries": 13,
-   "rows": 632
+   "rows": 636
   },
   "TWST": {
    "ok": true,
