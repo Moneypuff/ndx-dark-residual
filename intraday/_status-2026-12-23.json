@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "captured_utc": "2026-12-23T17:22:36+00:00",
+ "captured_utc": "2026-12-23T18:14:50+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
@@ -10,17 +10,17 @@
   "QQQ": {
    "ok": true,
    "expiries": 14,
-   "rows": 3344
+   "rows": 3332
   },
   "IWM": {
    "ok": true,
    "expiries": 15,
-   "rows": 1818
+   "rows": 1814
   },
   "SMH": {
    "ok": true,
    "expiries": 15,
-   "rows": 2125
+   "rows": 2140
   },
   "IGV": {
    "ok": true,
@@ -35,7 +35,7 @@
   "KRE": {
    "ok": true,
    "expiries": 14,
-   "rows": 745
+   "rows": 746
   },
   "GDX": {
    "ok": true,
@@ -60,7 +60,7 @@
   "XLK": {
    "ok": true,
    "expiries": 13,
-   "rows": 1313
+   "rows": 1311
   },
   "XLF": {
    "ok": true,
@@ -85,7 +85,7 @@
   "XLE": {
    "ok": true,
    "expiries": 12,
-   "rows": 804
+   "rows": 802
   },
   "XLI": {
    "ok": true,
@@ -95,7 +95,7 @@
   "XLB": {
    "ok": true,
    "expiries": 11,
-   "rows": 473
+   "rows": 476
   },
   "XLU": {
    "ok": true,
@@ -130,7 +130,7 @@
   "TSLA": {
    "ok": true,
    "expiries": 14,
-   "rows": 1647
+   "rows": 1657
   },
   "GOOGL": {
    "ok": true,
@@ -145,17 +145,17 @@
   "AMZN": {
    "ok": true,
    "expiries": 14,
-   "rows": 1001
+   "rows": 999
   },
   "MSFT": {
    "ok": true,
    "expiries": 16,
-   "rows": 1869
+   "rows": 1873
   },
   "META": {
    "ok": true,
    "expiries": 14,
-   "rows": 2107
+   "rows": 2104
   },
   "AMD": {
    "ok": true,
@@ -165,17 +165,17 @@
   "MU": {
    "ok": true,
    "expiries": 16,
-   "rows": 2555
+   "rows": 2556
   },
   "CRWV": {
    "ok": true,
    "expiries": 14,
-   "rows": 814
+   "rows": 823
   },
   "IONQ": {
    "ok": true,
    "expiries": 13,
-   "rows": 588
+   "rows": 589
   },
   "OWL": {
    "ok": true,
@@ -195,12 +195,12 @@
   "SPCX": {
    "ok": true,
    "expiries": 15,
-   "rows": 976
+   "rows": 972
   },
   "DRAM": {
    "ok": true,
    "expiries": 14,
-   "rows": 967
+   "rows": 969
   },
   "USO": {
    "ok": true,
@@ -230,7 +230,7 @@
   "EWY": {
    "ok": true,
    "expiries": 13,
-   "rows": 1916
+   "rows": 1920
   },
   "NBIS": {
    "ok": true,
@@ -240,7 +240,7 @@
   "AAOI": {
    "ok": true,
    "expiries": 13,
-   "rows": 632
+   "rows": 635
   },
   "TWST": {
    "ok": true,
@@ -255,7 +255,7 @@
   "NKE": {
    "ok": true,
    "expiries": 14,
-   "rows": 549
+   "rows": 550
   }
  }
 }
