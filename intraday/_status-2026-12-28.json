@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "captured_utc": "2026-12-28T18:20:56+00:00",
+ "captured_utc": "2026-12-28T19:26:43+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
@@ -10,22 +10,22 @@
   "QQQ": {
    "ok": true,
    "expiries": 18,
-   "rows": 3982
+   "rows": 3994
   },
   "IWM": {
    "ok": true,
    "expiries": 19,
-   "rows": 1975
+   "rows": 1976
   },
   "SMH": {
    "ok": true,
    "expiries": 17,
-   "rows": 2269
+   "rows": 2277
   },
   "IGV": {
    "ok": true,
    "expiries": 14,
-   "rows": 924
+   "rows": 923
   },
   "XBI": {
    "ok": true,
@@ -60,7 +60,7 @@
   "XLK": {
    "ok": true,
    "expiries": 12,
-   "rows": 1241
+   "rows": 1236
   },
   "XLF": {
    "ok": true,
@@ -130,7 +130,7 @@
   "TSLA": {
    "ok": true,
    "expiries": 16,
-   "rows": 1845
+   "rows": 1854
   },
   "GOOGL": {
    "ok": true,
@@ -155,27 +155,27 @@
   "META": {
    "ok": true,
    "expiries": 16,
-   "rows": 2335
+   "rows": 2336
   },
   "AMD": {
    "ok": true,
    "expiries": 17,
-   "rows": 2015
+   "rows": 2026
   },
   "MU": {
    "ok": true,
    "expiries": 18,
-   "rows": 2784
+   "rows": 2797
   },
   "CRWV": {
    "ok": true,
    "expiries": 13,
-   "rows": 782
+   "rows": 781
   },
   "IONQ": {
    "ok": true,
    "expiries": 12,
-   "rows": 579
+   "rows": 578
   },
   "OWL": {
    "ok": true,
@@ -195,12 +195,12 @@
   "SPCX": {
    "ok": true,
    "expiries": 17,
-   "rows": 1144
+   "rows": 1148
   },
   "DRAM": {
    "ok": true,
    "expiries": 16,
-   "rows": 1107
+   "rows": 1109
   },
   "USO": {
    "ok": true,
@@ -210,7 +210,7 @@
   "GLD": {
    "ok": true,
    "expiries": 18,
-   "rows": 2369
+   "rows": 2368
   },
   "SLV": {
    "ok": true,
@@ -225,22 +225,22 @@
   "TLT": {
    "ok": true,
    "expiries": 18,
-   "rows": 1229
+   "rows": 1230
   },
   "EWY": {
    "ok": true,
    "expiries": 12,
-   "rows": 1720
+   "rows": 1739
   },
   "NBIS": {
    "ok": true,
    "expiries": 15,
-   "rows": 948
+   "rows": 957
   },
   "AAOI": {
    "ok": true,
    "expiries": 12,
-   "rows": 644
+   "rows": 646
   },
   "TWST": {
    "ok": true,
