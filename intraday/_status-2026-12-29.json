@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "captured_utc": "2026-12-29T18:14:43+00:00",
+ "captured_utc": "2026-12-29T19:14:44+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
@@ -10,7 +10,7 @@
   "QQQ": {
    "ok": true,
    "expiries": 18,
-   "rows": 3972
+   "rows": 3970
   },
   "IWM": {
    "ok": true,
@@ -20,7 +20,7 @@
   "SMH": {
    "ok": true,
    "expiries": 17,
-   "rows": 2328
+   "rows": 2317
   },
   "IGV": {
    "ok": true,
@@ -75,7 +75,7 @@
   "XLY": {
    "ok": true,
    "expiries": 11,
-   "rows": 649
+   "rows": 651
   },
   "XLP": {
    "ok": true,
@@ -120,7 +120,7 @@
   "FXI": {
    "ok": true,
    "expiries": 15,
-   "rows": 545
+   "rows": 546
   },
   "AAPL": {
    "ok": true,
@@ -130,47 +130,47 @@
   "TSLA": {
    "ok": true,
    "expiries": 16,
-   "rows": 1880
+   "rows": 1870
   },
   "GOOGL": {
    "ok": true,
    "expiries": 16,
-   "rows": 1443
+   "rows": 1449
   },
   "NVDA": {
    "ok": true,
    "expiries": 17,
-   "rows": 1339
+   "rows": 1347
   },
   "AMZN": {
    "ok": true,
    "expiries": 16,
-   "rows": 1145
+   "rows": 1136
   },
   "MSFT": {
    "ok": true,
    "expiries": 18,
-   "rows": 2006
+   "rows": 2018
   },
   "META": {
    "ok": true,
    "expiries": 16,
-   "rows": 2352
+   "rows": 2351
   },
   "AMD": {
    "ok": true,
    "expiries": 17,
-   "rows": 2041
+   "rows": 2043
   },
   "MU": {
    "ok": true,
    "expiries": 18,
-   "rows": 2758
+   "rows": 2749
   },
   "CRWV": {
    "ok": true,
    "expiries": 13,
-   "rows": 783
+   "rows": 789
   },
   "IONQ": {
    "ok": true,
@@ -205,7 +205,7 @@
   "USO": {
    "ok": true,
    "expiries": 17,
-   "rows": 2344
+   "rows": 2338
   },
   "GLD": {
    "ok": true,
@@ -225,7 +225,7 @@
   "TLT": {
    "ok": true,
    "expiries": 18,
-   "rows": 1258
+   "rows": 1259
   },
   "EWY": {
    "ok": true,
@@ -240,17 +240,17 @@
   "AAOI": {
    "ok": true,
    "expiries": 12,
-   "rows": 641
+   "rows": 636
   },
   "TWST": {
    "ok": true,
    "expiries": 5,
-   "rows": 199
+   "rows": 198
   },
   "PURR": {
    "ok": true,
    "expiries": 10,
-   "rows": 292
+   "rows": 291
   },
   "NKE": {
    "ok": true,
