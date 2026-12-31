@@ -1,16 +1,16 @@
 {
  "date": "2026-12-31",
- "captured_utc": "2026-12-31T17:21:05+00:00",
+ "captured_utc": "2026-12-31T17:59:12+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
    "expiries": 17,
-   "rows": 4167
+   "rows": 4172
   },
   "QQQ": {
    "ok": true,
    "expiries": 17,
-   "rows": 3916
+   "rows": 3915
   },
   "IWM": {
    "ok": true,
@@ -20,7 +20,7 @@
   "SMH": {
    "ok": true,
    "expiries": 16,
-   "rows": 2182
+   "rows": 2184
   },
   "IGV": {
    "ok": true,
@@ -40,7 +40,7 @@
   "GDX": {
    "ok": true,
    "expiries": 13,
-   "rows": 1178
+   "rows": 1169
   },
   "EEM": {
    "ok": true,
@@ -60,7 +60,7 @@
   "XLK": {
    "ok": true,
    "expiries": 12,
-   "rows": 1240
+   "rows": 1238
   },
   "XLF": {
    "ok": true,
@@ -70,7 +70,7 @@
   "XLV": {
    "ok": true,
    "expiries": 11,
-   "rows": 854
+   "rows": 855
   },
   "XLY": {
    "ok": true,
@@ -125,12 +125,12 @@
   "AAPL": {
    "ok": true,
    "expiries": 16,
-   "rows": 1285
+   "rows": 1276
   },
   "TSLA": {
    "ok": true,
    "expiries": 15,
-   "rows": 1754
+   "rows": 1765
   },
   "GOOGL": {
    "ok": true,
@@ -145,7 +145,7 @@
   "AMZN": {
    "ok": true,
    "expiries": 15,
-   "rows": 1067
+   "rows": 1077
   },
   "MSFT": {
    "ok": true,
@@ -175,7 +175,7 @@
   "IONQ": {
    "ok": true,
    "expiries": 12,
-   "rows": 585
+   "rows": 583
   },
   "OWL": {
    "ok": true,
@@ -200,17 +200,17 @@
   "DRAM": {
    "ok": true,
    "expiries": 15,
-   "rows": 1025
+   "rows": 1024
   },
   "USO": {
    "ok": true,
    "expiries": 16,
-   "rows": 2292
+   "rows": 2283
   },
   "GLD": {
    "ok": true,
    "expiries": 17,
-   "rows": 2259
+   "rows": 2252
   },
   "SLV": {
    "ok": true,
@@ -230,22 +230,22 @@
   "EWY": {
    "ok": true,
    "expiries": 12,
-   "rows": 1713
+   "rows": 1710
   },
   "NBIS": {
    "ok": true,
    "expiries": 15,
-   "rows": 934
+   "rows": 932
   },
   "AAOI": {
    "ok": true,
    "expiries": 12,
-   "rows": 634
+   "rows": 629
   },
   "TWST": {
    "ok": true,
    "expiries": 5,
-   "rows": 200
+   "rows": 199
   },
   "PURR": {
    "ok": true,
