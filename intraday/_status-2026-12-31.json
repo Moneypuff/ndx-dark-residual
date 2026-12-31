@@ -1,16 +1,16 @@
 {
  "date": "2026-12-31",
- "captured_utc": "2026-12-31T19:09:59+00:00",
+ "captured_utc": "2026-12-31T20:04:33+00:00",
  "symbols": {
   "SPY": {
    "ok": true,
    "expiries": 17,
-   "rows": 4167
+   "rows": 4169
   },
   "QQQ": {
    "ok": true,
    "expiries": 17,
-   "rows": 3917
+   "rows": 3919
   },
   "IWM": {
    "ok": true,
@@ -25,7 +25,7 @@
   "IGV": {
    "ok": true,
    "expiries": 14,
-   "rows": 923
+   "rows": 924
   },
   "XBI": {
    "ok": true,
@@ -60,7 +60,7 @@
   "XLK": {
    "ok": true,
    "expiries": 12,
-   "rows": 1240
+   "rows": 1239
   },
   "XLF": {
    "ok": true,
@@ -85,7 +85,7 @@
   "XLE": {
    "ok": true,
    "expiries": 13,
-   "rows": 867
+   "rows": 861
   },
   "XLI": {
    "ok": true,
@@ -110,7 +110,7 @@
   "XLC": {
    "ok": true,
    "expiries": 10,
-   "rows": 576
+   "rows": 574
   },
   "KWEB": {
    "ok": true,
@@ -130,12 +130,12 @@
   "TSLA": {
    "ok": true,
    "expiries": 15,
-   "rows": 1763
+   "rows": 1770
   },
   "GOOGL": {
    "ok": true,
    "expiries": 15,
-   "rows": 1364
+   "rows": 1356
   },
   "NVDA": {
    "ok": true,
@@ -150,32 +150,32 @@
   "MSFT": {
    "ok": true,
    "expiries": 17,
-   "rows": 1894
+   "rows": 1908
   },
   "META": {
    "ok": true,
    "expiries": 15,
-   "rows": 2180
+   "rows": 2181
   },
   "AMD": {
    "ok": true,
    "expiries": 16,
-   "rows": 1872
+   "rows": 1882
   },
   "MU": {
    "ok": true,
    "expiries": 17,
-   "rows": 2487
+   "rows": 2480
   },
   "CRWV": {
    "ok": true,
    "expiries": 13,
-   "rows": 782
+   "rows": 780
   },
   "IONQ": {
    "ok": true,
    "expiries": 12,
-   "rows": 584
+   "rows": 585
   },
   "OWL": {
    "ok": true,
@@ -235,12 +235,12 @@
   "NBIS": {
    "ok": true,
    "expiries": 15,
-   "rows": 932
+   "rows": 934
   },
   "AAOI": {
    "ok": true,
    "expiries": 12,
-   "rows": 629
+   "rows": 632
   },
   "TWST": {
    "ok": true,
